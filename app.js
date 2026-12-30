@@ -43,14 +43,14 @@ document.querySelector('.close').addEventListener('click', () => dialog.close())
 dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
 form.addEventListener('submit', event => {
   event.preventDefault();
-  quoteStatus.textContent = 'Форма заполнена. В прототипе данные не отправляются.';
+  quoteStatus.textContent = 'Заявка не отправлена. Вы можете связаться с нами по телефону или в мессенджере.';
 });
 
 document.addEventListener('submit', event => {
   const request = event.target.closest('[data-home-quote]');
   if (!request) return;
   event.preventDefault();
-  request.querySelector('[role="status"]').textContent = 'Форма заполнена. В прототипе данные не отправляются.';
+  request.querySelector('[role="status"]').textContent = 'Заявка не отправлена. Вы можете связаться с нами по телефону или в мессенджере.';
 });
 
 document.addEventListener('click', event => {
