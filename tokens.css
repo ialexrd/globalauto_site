@@ -1,0 +1,53 @@
+:root {
+  /* Основная палитра */
+  --ga-white: #F9FAFB;
+  --ga-cold: #7DE2DF;
+  --ga-laguna: #35ACBE;
+  --ga-dark: #1A1D2E;
+  /* Поверхности и текст */
+  --ga-surface: #FFFFFF;
+  --ga-surface-soft: #F0F3F5;
+  --ga-surface-tint: #E5F5F5;
+  --ga-text: var(--ga-dark);
+  --ga-text-muted: #50586A;
+  --ga-border: #D4DBE1;
+  --ga-control-border: #758392;
+  --ga-link: #086B7C;
+  --ga-focus: #086B7C;
+  --ga-hover-dark: #30364D;
+  --ga-success: #176745;
+  --ga-error: #A52A39;
+  /* Шрифт и размеры */
+  --ga-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --ga-text-xs: 12px;
+  --ga-text-sm: 14px;
+  --ga-text-md: 16px;
+  --ga-text-lg: 20px;
+  --ga-text-xl: 24px;
+  --ga-heading-sm: 32px;
+  --ga-heading-md: 40px;
+  --ga-heading-lg: 56px;
+  --ga-space-1: 4px;
+  --ga-space-2: 8px;
+  --ga-space-3: 12px;
+  --ga-space-4: 16px;
+  --ga-space-6: 24px;
+  --ga-space-8: 32px;
+  --ga-space-12: 48px;
+  --ga-space-16: 64px;
+  --ga-radius-sm: 8px;
+  --ga-radius-md: 16px;
+  --ga-radius-lg: 24px;
+  --ga-radius-pill: 999px;
+  --ga-shadow: 0 8px 24px rgb(26 29 46 / 8%);
+  --ga-container: 1320px;
+}
+/* Сетка сайта */
+.ga-container{width:min(100%,var(--ga-container));margin-inline:auto;padding-inline:clamp(16px,4vw,48px)}
+.ga-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+@media(max-width:1024px){.ga-grid{grid-template-columns:repeat(8,minmax(0,1fr));gap:20px}}
+@media(max-width:640px){.ga-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}}
+:root {
+  --ga-consultation: #086B7C;
+  --ga-consultation-hover: #075563;
+}
